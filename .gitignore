@@ -1,0 +1,29 @@
+# Generated operating system images
+*.iso
+*.img
+*.qcow2
+*.vdi
+*.vmdk
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build files
+build/*
+!build/.gitkeep
+
+# Temporary files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
